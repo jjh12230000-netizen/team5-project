@@ -1,0 +1,72 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  font-family: "Source Sans 3", "맑은 고딕", system-ui, sans-serif;
+  color: #172e3b;
+  background: #f7f8f5;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+header { background: #102e40; }
+nav, main, footer { width: min(64rem, 92%); margin: auto; }
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem 1.2rem;
+  padding: 1rem 0;
+}
+nav a { color: white; text-decoration: none; }
+nav a:first-child { margin-right: auto; font-weight: 750; }
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+
+main { padding: 2rem 0; }
+h1, h2, h3 { color: #102e40; line-height: 1.25; }
+h1 { margin: .2em 0; font-size: clamp(2rem, 5vw, 3.8rem); }
+h2 { margin-top: 1.8em; }
+a { color: #07596b; text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid #b76d16; outline-offset: 3px; }
+
+.hero, .cards { display: grid; gap: 1.4rem; }
+.hero { grid-template-columns: 1fr 1fr; align-items: center; }
+.cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+
+article, details, .filters {
+  padding: 1rem 1.2rem;
+  background: white;
+  border: 1px solid #ccd8db;
+  border-radius: .55rem;
+}
+#finder { margin-top: 1rem; }
+article h3 { margin-top: 0; }
+details { margin: .65rem 0; }
+summary { cursor: pointer; font-weight: 700; }
+
+figure { margin: 0; }
+figure img { display: block; width: 100%; border-radius: .55rem; }
+figcaption, footer { font-size: .92rem; color: #455b64; }
+
+.filters { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem; }
+select, input, button { font: inherit; padding: .25rem .45rem; max-width: 100%; }
+button { cursor: pointer; }
+
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: white; }
+th, td { padding: .75rem; border-bottom: 1px solid #ccd8db; text-align: left; }
+thead { background: #deecea; }
+footer { padding: 1rem 0 2rem; border-top: 1px solid #ccd8db; }
+
+@media (max-width: 700px) {
+  .hero { grid-template-columns: 1fr; }
+  nav a:first-child { flex-basis: 100%; }
+  th, td { padding: .5rem; }
+}
