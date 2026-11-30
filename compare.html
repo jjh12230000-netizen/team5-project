@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UDT/SEAL과 SSU 비교</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer></script>
+</head>
+<body>
+<header><nav aria-label="주 메뉴"><a href="index.html">해군 특수부대 가이드</a></nav></header>
+<main>
+  <h1>UDT/SEAL과 SSU 비교</h1>
+  <p>두 분야가 생명을 보호하는 방식은 어떻게 다를까요? 표에서 목적, 역사, 활동 사례를 비교해 보세요.</p>
+
+  <form class="filters" hidden>
+    <label>분류
+      <select>
+        <option value="">전체</option>
+        <option value="role">임무</option>
+        <option value="history">역사</option>
+        <option value="case">사례</option>
+      </select>
+    </label>
+    <label>검색 <input type="search" placeholder="예: 선박"></label>
+    <button type="reset">초기화</button>
+  </form>
+  <p id="result" aria-live="polite"></p>
+
+  <div class="table-wrap">
+    <table id="records">
+      <thead>
+        <tr><th scope="col">항목</th><th scope="col">UDT/SEAL</th><th scope="col">SSU</th></tr>
+      </thead>
+      <tbody>
+        <tr data-group="role"><th scope="row">주요 목적</th><td>해상 특수작전과 대테러 대응</td><td>조난자·선박 구조와 해난사고 지원</td></tr>
+        <tr data-group="role"><th scope="row">전문 분야</th><td>해상·육상·공중에서의 특수전</td><td>심해잠수와 해난구조</td></tr>
+        <tr data-group="history"><th scope="row">출발점</th><td>1955년 수중파괴대</td><td>1950년 해상공작대</td></tr>
+        <tr data-group="case"><th scope="row">활동 사례</th><td>2011년 아덴만 선원 구출</td><td>2019년 헝가리 유람선 사고 대응팀에 심해잠수사 참여</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>자주 묻는 질문</h2>
+  <details>
+    <summary>SSU는 어디에 소속되나요?</summary>
+    <p>2018년 해군 특수전전단 예하 해난구조전대로 재창설됐습니다.</p>
+  </details>
+  <details>
+    <summary>두 분야 모두 사람을 구한 사례가 있나요?</summary>
+    <p>있습니다. 위 표의 아덴만 사례는 해적에게 피랍된 선원을 구출한 일이고,
+      헝가리 사례는 선박 침몰 사고에 대응한 일입니다.</p>
+  </details>
+  <p>자료 · <a href="https://kookbang.dema.mil.kr/newsWeb/20250225/2/ATCE_CTGR_0010040000/view.do">국방일보의 부대 소개</a> ·
+    <a href="https://www.yna.co.kr/view/AKR20190530162300504">연합뉴스의 헝가리 대응팀 보도</a></p>
+</main>
+<footer>오픈소스개발과 활용 · 5조 학생 프로젝트</footer>
+</body>
+</html>
