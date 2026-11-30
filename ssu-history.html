@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SSU 연혁 | 대한민국 해군 특수부대 가이드</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="주 메뉴">
+      <a href="index.html">해군 특수부대 가이드</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>SSU 연혁</h1>
+    <p>해상공작대의 창설부터 해외 사고 대응과 국제 구조 훈련까지 이어진 기록입니다.</p>
+
+    <form class="filters" hidden>
+      <label>
+        분류
+        <select>
+          <option value="">전체</option>
+          <option value="org">조직</option>
+          <option value="event">활동</option>
+        </select>
+      </label>
+      <label>
+        검색
+        <input type="search" placeholder="연도 또는 사건">
+      </label>
+      <button type="reset">초기화</button>
+    </form>
+
+    <p id="result" aria-live="polite"></p>
+
+    <table id="records">
+      <thead>
+        <tr>
+          <th scope="col">시기</th>
+          <th scope="col">주요 내용</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-group="org">
+          <th scope="row">1950.09.01</th>
+          <td>해상공작대가 창설됐다.</td>
+        </tr>
+        <tr data-group="org">
+          <th scope="row">1954.08.01</th>
+          <td>부대 이름이 해난구조대로 바뀌었다.</td>
+        </tr>
+        <tr data-group="org">
+          <th scope="row">2018.09.01</th>
+          <td>특수전전단 예하 해난구조전대로 재창설됐다.</td>
+        </tr>
+        <tr data-group="event">
+          <th scope="row">2019</th>
+          <td>헝가리 다뉴브강 유람선 침몰 사고에 대응하기 위해 정부 신속대응팀에 SSU 잠수 인력이 참여했다.</td>
+        </tr>
+        <tr data-group="event">
+          <th scope="row">2025.04</th>
+          <td>진해에서 한국과 미국 해군 잠수사들이 연합 구조 훈련인 SALVEX에 참가했다.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>참고 자료</h2>
+    <ul>
+      <li><a href="https://kookbang.dema.mil.kr/newsWeb/20250225/2/ATCE_CTGR_0010040000/view.do">국방일보 · 해난구조전대의 조직 변천</a></li>
+      <li><a href="https://www.yna.co.kr/view/AKR20190530162300504">연합뉴스 · 헝가리 사고 신속대응팀 구성</a></li>
+      <li><a href="https://www.dvidshub.net/news/495398/us-and-rok-navy-divers-conclude-successful-salvex-korea-2025">DVIDS · 2025년 한미 SALVEX 훈련 기록</a></li>
+    </ul>
+  </main>
+
+  <footer>오픈소스개발과 활용 · 5조 학생 프로젝트</footer>
+</body>
+</html>
