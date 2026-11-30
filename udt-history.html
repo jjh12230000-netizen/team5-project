@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UDT/SEAL 연혁 | 대한민국 해군 특수부대 가이드</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="주 메뉴">
+      <a href="index.html">해군 특수부대 가이드</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>UDT/SEAL 연혁</h1>
+    <p>해군 수중파괴대가 창설된 뒤 부대의 이름과 임무가 어떻게 바뀌었는지 살펴봅니다.</p>
+
+    <form class="filters" hidden>
+      <label>
+        분류
+        <select>
+          <option value="">전체</option>
+          <option value="org">조직</option>
+          <option value="role">임무</option>
+          <option value="event">활동</option>
+        </select>
+      </label>
+      <label>
+        검색
+        <input type="search" placeholder="연도 또는 사건">
+      </label>
+      <button type="reset">초기화</button>
+    </form>
+
+    <p id="result" aria-live="polite"></p>
+
+    <table id="records">
+      <thead>
+        <tr>
+          <th scope="col">시기</th>
+          <th scope="col">주요 내용</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-group="org">
+          <th scope="row">1955.11.09</th>
+          <td>해군 수중파괴대가 창설됐다.</td>
+        </tr>
+        <tr data-group="role">
+          <th scope="row">1968</th>
+          <td>폭발물 처리 임무가 추가됐다.</td>
+        </tr>
+        <tr data-group="role">
+          <th scope="row">1976</th>
+          <td>육·해·공에서 활동하는 SEAL 임무가 추가됐다.</td>
+        </tr>
+        <tr data-group="role">
+          <th scope="row">1993</th>
+          <td>해상 대테러 임무가 추가됐다.</td>
+        </tr>
+        <tr data-group="event">
+          <th scope="row">2011.01</th>
+          <td>청해부대가 아덴만 여명작전에서 삼호주얼리호 선원 21명을 구출했다.</td>
+        </tr>
+        <tr data-group="org">
+          <th scope="row">2012</th>
+          <td>부대 명칭이 특수전여단에서 특수전전단으로 바뀌었다.</td>
+        </tr>
+        <tr data-group="event">
+          <th scope="row">2025.11</th>
+          <td>수중파괴대 창설 70주년 기념식이 열렸다.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>참고 자료</h2>
+    <ul>
+      <li><a href="https://kookbang.dema.mil.kr/newsWeb/20211103/16/BBSMSTR_000000010021/view.do">국방일보 · UDT/SEAL 임무 변천</a></li>
+      <li><a href="https://www.korea.kr/news/issueQAView.do?newsId=148705264">대한민국 정책브리핑 · 아덴만 여명작전</a></li>
+      <li><a href="https://www.yna.co.kr/view/AKR20151104051100014">연합뉴스 · 해군 UDT 창설 60주년과 부대 연혁</a></li>
+      <li><a href="https://kookbang.dema.mil.kr/newsWeb/20251110/1/ATCE_CTGR_0010040000/view.do">국방일보 · 창설 70주년 기념식</a></li>
+    </ul>
+  </main>
+
+  <footer>오픈소스개발과 활용 · 5조 학생 프로젝트</footer>
+</body>
+</html>
